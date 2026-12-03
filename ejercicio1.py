@@ -7,7 +7,9 @@ elif duracion <= 59:
 elif duracion <= 119:
     print(peli,",pelicula estandar")
 elif duracion <= 150:
-    print(peli,",PRO")    
+    print(peli,",PRO")
+elif duracion <= 160:
+    print(peli,",PROMAX")    
 elif duracion <= 179:
     print(peli,",pelicula larga")
 else:
